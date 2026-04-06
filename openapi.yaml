@@ -1,0 +1,40 @@
+openapi: 3.0.3
+info:
+  title: API Personnes
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:3000
+
+paths:
+  /personnes:
+    get:
+      summary: Lister les personnes
+      responses:
+        "200":
+          description: OK
+
+    post:
+      summary: Ajouter une personne
+      responses:
+        "200":
+          description: OK
+
+  /personnes/{id}:
+    get:
+      summary: Lire une personne
+      responses:
+        "200":
+          description: OK
+
+    put:
+      summary: Modifier une personne
+      responses:
+        "200":
+          description: OK
+
+    delete:
+      summary: Supprimer une personne
+      responses:
+        "200":
+          description: OK
